@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+  color: #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.choices button {
+  font-size: 18px;
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f8ef7;
+  color: white;
+  cursor: pointer;
+ 
+}
+
+.choices button:hover {
+  background-color: #3b6fc2;
+}
+
+.result {
+  margin-top: 30px;
+  font-size: 20px;
+}
